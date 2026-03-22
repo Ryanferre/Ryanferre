@@ -1,8 +1,10 @@
 ### 🧑🏽‍💻 Ryan ferreira
 
- **`Desenvolvedor front-end`**
+ **`Desenvolvedor full-stak`**
 
- Me chamo Ryan ferreira, tenho 23 anos e sou natural do Ceará. A tecnologia sempre fez parte da minha vida, e sou fascinado pela forma como ela facilita o nosso dia a dia. Iniciei meus estudos em programação no início de 2023 e, em novembro do mesmo ano, comecei a faculdade em Análise e Desenvolvimento de Sistemas, onde sigo atualmente. Em outubro de 2024, iniciei meu estágio no PB compass.uou, no qual a minha função era aprender e praticar tecnologias voltadas para o fron-end como Typescript, rect, tailwind, css, javascript e entre outras. Atravez do estagio, consegui a minha certificação aws(CLF-C02).
+ Me chamo Ryan ferreira, tenho 24 anos e sou natural do Ceará. A tecnologia sempre fez parte da minha vida, e sou fascinado pela forma como ela facilita o nosso dia a dia. Iniciei meus estudos em programação no início de 2023 e, em novembro do mesmo ano, comecei a faculdade em Análise e Desenvolvimento de Sistemas, onde sigo atualmente. Em outubro de 2024, iniciei meu estágio no PB compass.uou, no qual a minha função era aprender e praticar tecnologias voltadas para o fron-end como Typescript, rect, tailwind, css, javascript e entre outras. Atravez do estagio, consegui a minha certificação aws(CLF-C02). Atualmente estou desenvolvendo meu proprio sistema para auxiliar profissionais da area da educação. O sistema conta com agentes de IA para geração de atividades e análise via prompt engineering, microserviços modulares com baixo acoplamento e foco em escalabilidade, deploy escalável ultilizando mensageria e filas para processamento assíncrono, API WhatsApp(Meta) para chat em tempo real e entrega de dados, fluxo de autenticação e identidade via Clerck e JWT, gestão híbrida com postgreSQL e cache em redis, interface diâmicas em react com gerenciamento de estado e rotas
+
+ O PROJETO AINDA SE ENCONTRA EM FASE DE DESENVOLVIMENTO E VALIDAÇÃO. MAS ESTOU A DISPOSIÇÃO PARA CONVERSAR SOBRE O MESMO E APRESENTAR RESULTADOS E IMPACTOS QUE PROJETO TRAZ NA VIDA DOS PROFISSIONAIS DA EDUCAÇÃO
  
 ### 🧑🏽‍💻 Linguagens e tecnologias:
 <div style="display: iline_block">
