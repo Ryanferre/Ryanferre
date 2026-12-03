@@ -26,5 +26,6 @@
  <img width="70" height="70" src="https://icon.icepanel.io/Technology/svg/Python.svg" />
  <img width="70" height="70" src="https://icon.icepanel.io/Technology/png-shadow-512/Linux.png" />
  <img width="70" height="70" src="https://icon.icepanel.io/Technology/svg/RabbitMQ.svg" />
+ <img width="70" height="70" src="https://icon.icepanel.io/Technology/svg/Redis.svg" />
 </p>
 </div>
