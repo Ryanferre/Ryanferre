@@ -21,7 +21,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"  width="70" height="70" alt="MySQL"/>
   <img  width="70" height="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img  width="70" height="70" src="https://i.postimg.cc/t4zkL1Y0/docker-removebg-preview.png" />
-  <img  width="40" height="40" style="margin-left: -1000px;" src="https://icon.icepanel.io/Technology/png-shadow-512/AWS.png"/>
+  <img  width="70" height="70" style="margin-left: -1000px;" src="https://icon.icepanel.io/Technology/png-shadow-512/AWS.png"/>
  <img width="70" height="70" src="https://icon.icepanel.io/Technology/svg/Azure.svg" />
 </p>
  <img width="70" height="70" src="https://icon.icepanel.io/Technology/svg/Python.svg" />
