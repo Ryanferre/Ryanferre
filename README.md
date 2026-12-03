@@ -15,7 +15,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="50" height="50" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"  width="50" height="50" alt="PHP"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  width="50" height="50" alt="React"/>
-  <img src="https://www.ramx.in/blog/nextjs.png"  width="100" height="100" alt="Next"/>
+  <img src="https://icon.icepanel.io/Technology/svg/Kaggle.svg"  width="100" height="100" alt="Next"/>
   <img width="60" height="60" src="https://nodejs.org/static/logos/nodejsStackedLight.svg" alt="nodeJs-logo"/>
  <img src="https://www.datocms-assets.com/65796/1650844430-prisma2244.jpeg"  width="90" height="50" alt="PrismaORM"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"  width="50" height="50" alt="TailwindCSS"/>
