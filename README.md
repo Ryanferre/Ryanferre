@@ -14,8 +14,8 @@
   <img style="margin-left: 100px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="70" height="70" alt="TypeScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="70" height="70" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"  width="70" height="70" alt="React"/>
-  <img src="https://icon.icepanel.io/Technology/svg/Kaggle.svg"  width="60" height="60" alt="Next"/>
-  <img width="60" height="60" src="https://nodejs.org/static/logos/nodejsStackedLight.svg" alt="nodeJs-logo"/>
+  <img src="https://icon.icepanel.io/Technology/svg/Kaggle.svg"  width="70" height="70" alt="Next"/>
+  <img width="70" height="70" src="https://nodejs.org/static/logos/nodejsStackedLight.svg" alt="nodeJs-logo"/>
  <img src="https://www.datocms-assets.com/65796/1650844430-prisma2244.jpeg"  width="90" height="50" alt="PrismaORM"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"  width="50" height="50" alt="TailwindCSS"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"  width="50" height="50" alt="MySQL"/>
